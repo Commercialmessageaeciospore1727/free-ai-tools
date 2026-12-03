@@ -1000,6 +1000,55 @@ export const tools: Tool[] = [
 
   // Agent Frameworks
   {
+    id: "taskade",
+    name: "Taskade",
+    category: "agent",
+    shortDescription: "Free workspace: 2 members, 3 Genesis apps, 1 agent",
+    description:
+      "Taskade Genesis turns one prompt into a working hosted app—a CRM, client portal, invoice tracker, inventory board, or booking page—and you can clone a ready app from the App Factory and change it. Taskade EVE is the workspace agent that remembers the work, asks when it needs a fact, and runs the next step; automations connect the tools you already use. Publish the app and let clients sign in on every plan. This is a freemium workspace—not a free LLM API.",
+    website: "https://www.taskade.com",
+    docs: "https://www.taskade.com/pricing",
+    pricing: {
+      type: "freemium",
+      freeTier:
+        "2 workspace members, 3 Taskade Genesis apps, 1 agent, 10 automation runs/billing period, 0 starting AI credits (earn via referrals and invites)",
+      paidTier: "Pro from $10/mo billed annually",
+      creditCardRequired: false,
+    },
+    limits: {
+      credits: "0 starting AI credits on Free",
+    },
+    tags: ["agent", "no-code", "app-builder", "workspace", "free-tier", "automation"],
+    deployment: "api",
+    openSource: false,
+    features: [
+      "Taskade Genesis prompt-to-app",
+      "Taskade EVE workspace agent",
+      "Automations on every plan",
+      "Hosted apps",
+      "App User sign-in on Free",
+      "Multiple project views",
+    ],
+    pros: [
+      "Concrete Free limits (members, apps, agent)—not pitched as unlimited API access",
+      "Full builder + agent workflow on a free account",
+      "No credit card to sign up",
+    ],
+    cons: [
+      "Free starts with 0 AI credits until you earn or upgrade",
+      "Custom domains and higher AI allowance need a paid plan",
+      "Not for self-hosted LLM API plumbing",
+    ],
+    useCases: [
+      "Teams testing prompt-to-app on a free workspace",
+      "Client portals with sign-in",
+      "Light automations without running your own agents stack",
+    ],
+    featured: false,
+    verified: true,
+    addedDate: "2026-12-03",
+  },
+  {
     id: "n8n",
     name: "n8n",
     category: "agent",

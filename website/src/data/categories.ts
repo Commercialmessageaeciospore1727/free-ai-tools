@@ -58,7 +58,7 @@ export const categories: Category[] = [
     description: "Frameworks for building autonomous AI agents and workflows",
     icon: "Bot",
     color: "#6366F1",
-    toolCount: 10,
+    toolCount: 6,
     featured: true,
   },
   {

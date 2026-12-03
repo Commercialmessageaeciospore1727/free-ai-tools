@@ -13,6 +13,18 @@ The repository organizes resources by category. This structure helps you choose 
 ### AI Agents and Automation
 These tools handle complex tasks. They can draft emails, summarize documents, or manage your schedule. Use these to save time on repetitive office work.
 
+#### [Taskade](https://www.taskade.com)
+
+**Free workspace:** 2 members, 3 Taskade Genesis apps, 1 agent, 10 automation runs per billing period
+
+- Taskade Genesis: prompt to a hosted app (CRM, portal, booking, and more)
+- Taskade EVE workspace agent + automations in one workspace
+- 0 starting AI credits on Free (earn via referrals and invites; upgrade for more)
+- No credit card required to sign up
+- Not a free LLM API—workspace product with verified Free limits
+
+**[Pricing](https://www.taskade.com/pricing)** · Last verified: 2026-12-03
+
 ### Large Language Model APIs
 These services power smart chatbots and writing assistants. You can connect these models to your own applications. Many offer free tiers for testing.
 
